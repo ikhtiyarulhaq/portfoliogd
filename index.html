@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ikhtiyar | Strategic Graphic Designer</title>
+  <meta name="description" content="Strategic Graphic Designer building intelligent visual systems with clarity, depth and impact." />
+  <meta name="keywords" content="Graphic Designer, Branding, UI Design, Campaign Design, Portfolio" />
+  <meta name="author" content="Ikhtiyar" />
+
+  <meta property="og:title" content="Ikhtiyar | Strategic Graphic Designer" />
+  <meta property="og:description" content="Designing Intelligent Visual Systems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://source.unsplash.com/1200x630/?design,abstract" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0F172A',
+            accent: '#22D3EE',
+            highlight: '#A78BFA',
+            neutral: '#F8FAFC'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Space Grotesk', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <style>
+    body { cursor: none; }
+    .cursor-dot {
+      width: 8px;
+      height: 8px;
+      background: #22D3EE;
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+    }
+    .cursor-outline {
+      width: 30px;
+      height: 30px;
+      border: 1px solid #22D3EE;
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      z-index: 9998;
+    }
+  </style>
+</head>
+
+<body class="bg-primary text-neutral font-sans dark:bg-primary transition-colors duration-300">
+
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+
+<header class="fixed w-full z-50 backdrop-blur-md bg-primary/60 transition-all">
+  <div class="max-w-[1280px] mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="font-heading text-lg tracking-wide">IKHTIYAR</h1>
+    <nav class="hidden md:flex gap-8 text-sm">
+      <a href="#about" class="hover:text-accent">About</a>
+      <a href="#work" class="hover:text-accent">Work</a>
+      <a href="#services" class="hover:text-accent">Services</a>
+      <a href="#insights" class="hover:text-accent">Insights</a>
+      <a href="#contact" class="hover:text-accent">Contact</a>
+    </nav>
+    <button id="themeToggle" class="text-sm border px-3 py-1 rounded-full border-accent hover:bg-accent hover:text-primary transition">Mode</button>
+  </div>
+</header>
+
+<section class="min-h-screen flex items-center justify-center text-center px-6 relative overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-br from-accent/10 via-highlight/10 to-primary"></div>
+  <div class="relative z-10 max-w-3xl">
+    <h2 class="font-heading text-4xl md:text-6xl mb-6">Designing Intelligent Visual Systems.</h2>
+    <p class="text-lg text-gray-300 mb-8">Strategic Graphic Designer building brands with clarity, depth and impact.</p>
+    <a href="#work" class="px-6 py-3 border border-accent rounded-full hover:bg-accent hover:text-primary transition transform hover:scale-105">View Work</a>
+  </div>
+</section>
+
+<footer class="py-6 text-center text-sm border-t border-gray-700">
+  © 2026 Ikhtiyar. All rights reserved.
+</footer>
+
+<script>
+  gsap.registerPlugin(ScrollTrigger);
+</script>
+
+</body>
+</html>
